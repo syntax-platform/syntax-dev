@@ -1,0 +1,4 @@
+:HL["/syntax-dev/docs/_next/static/chunks/061nmw3ibgeq6.css","style"]
+2:[["children",{"s":"__PAGE__","h":160}]]
+1:[["children",{"s":{"n":"slug","t":"oc","k":"storybook","s":["search.json"]},"h":64,"c":"$Q2"}]]
+0:{"b":"8ysEpVOITt2IlbT9fqzLk","t":{"t":{"s":"","h":16,"c":"$Q1"}}}
